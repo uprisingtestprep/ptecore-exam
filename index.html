@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>PTE Core Practice Simulator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <section id="gate" class="screen gate">
+    <div class="gate-card">
+      <div class="brand">UPRISING TEST PREP</div>
+      <h1>PTE Core Practice Simulator</h1>
+      <p>Practice all 19 task types from the 1,000-item question bank.</p>
+      <label for="code">Access code</label>
+      <input id="code" autocomplete="off" spellcheck="false" placeholder="Enter access code">
+      <button id="unlock" class="primary">Open simulator</button>
+      <p id="gate-error" class="error" role="alert"></p>
+      <p class="notice">Unofficial practice only. This simulator does not reproduce Pearson's scoring engine and cannot predict an official PTE Core or CLB score.</p>
+    </div>
+  </section>
+
+  <section id="sim" class="screen hidden">
+    <header class="topbar">
+      <div><span class="brand small">PTE CORE</span><strong id="task-name"></strong></div>
+      <div class="top-actions"><span id="timer" class="timer">00:00</span><button id="finish">Finish and review</button></div>
+    </header>
+    <div class="progress"><div id="progress-bar"></div></div>
+    <main>
+      <aside>
+        <label for="task-filter">Task type</label>
+        <select id="task-filter"></select>
+        <label for="jump">Question</label>
+        <select id="jump"></select>
+        <div id="meta" class="meta"></div>
+        <p class="notice compact">Open speaking and writing responses are saved for comparison, not automatically scored.</p>
+      </aside>
+      <article class="card">
+        <div id="counter" class="eyebrow"></div>
+        <h2 id="instructions"></h2>
+        <div id="media"></div>
+        <div id="prompt"></div>
+        <div id="response"></div>
+        <div class="nav">
+          <button id="prev">Previous</button>
+          <button id="clear">Clear response</button>
+          <button id="next" class="primary">Save and next</button>
+        </div>
+      </article>
+    </main>
+  </section>
+
+  <section id="review" class="screen hidden">
+    <header class="topbar"><div><span class="brand small">PTE CORE</span><strong>Answer review</strong></div><button id="return">Return to practice</button></header>
+    <div class="review-wrap">
+      <div id="summary" class="summary"></div>
+      <p class="notice">The objective result below is only a practice-bank check. Spoken and extended written responses require self-review and are not converted into an official PTE Core or CLB score.</p>
+      <div id="review-list"></div>
+    </div>
+  </section>
+  <script src="app.js"></script>
+</body>
+</html>
